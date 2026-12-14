@@ -1,0 +1,8 @@
+# PC / Colab (training)
+tensorflow>=2.16
+keras>=3
+keras-hub
+huggingface_hub
+numpy
+pillow
+# Raspberry Pi (inference) uses the lab venv: Python 3.11, numpy==1.26.4, opencv-python, tflite-runtime
