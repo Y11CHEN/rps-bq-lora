@@ -1,0 +1,35 @@
+{
+  "base_cgi_test": 0.8252688172043011,
+  "base_real_test": 0.5157232704402516,
+  "runs": {
+    "head": {
+      "real_test_acc": 0.7232704402515723,
+      "adapter_KB": 3.380859375,
+      "trainable_params": 1731,
+      "n_adapted_layers": 0,
+      "train_s": 59
+    },
+    "fp": {
+      "real_test_acc": 0.8930817610062893,
+      "adapter_KB": 106.630859375,
+      "trainable_params": 54595,
+      "n_adapted_layers": 22,
+      "train_s": 659
+    },
+    "binary": {
+      "real_test_acc": 0.8176100628930818,
+      "adapter_KB": 9.876953125,
+      "trainable_params": 54617,
+      "n_adapted_layers": 22,
+      "train_s": 882
+    }
+  },
+  "config": {
+    "rank": 8,
+    "epochs": 12,
+    "base_epochs": 8,
+    "img": 96,
+    "seed": 0
+  },
+  "note": "adapter_KB includes the 3-class head (1731 params, FP16 = 3.38 KB). Test: 372 CGI images / 159 real-photo hand crops."
+}
