@@ -1,0 +1,36 @@
+{
+  "base_cgi_test": 0.8387096774193549,
+  "base_real_test": 0.559748427672956,
+  "runs": {
+    "head": {
+      "real_test_acc": 0.7547169811320755,
+      "adapter_KB": 3.380859375,
+      "trainable_params": 1731,
+      "n_adapted_layers": 0,
+      "train_s": 60
+    },
+    "fp": {
+      "real_test_acc": 0.8742138364779874,
+      "adapter_KB": 106.630859375,
+      "trainable_params": 54595,
+      "n_adapted_layers": 22,
+      "train_s": 658
+    },
+    "binary": {
+      "real_test_acc": 0.7924528301886793,
+      "adapter_KB": 9.876953125,
+      "trainable_params": 54617,
+      "n_adapted_layers": 22,
+      "train_s": 694
+    }
+  },
+  "config": {
+    "rank": 8,
+    "epochs": 12,
+    "base_epochs": 8,
+    "img": 96,
+    "out": "results_rerun",
+    "seed": 0,
+    "limit": null
+  }
+}
