@@ -1,0 +1,6 @@
+data/
+data_npz/
+__pycache__/
+*.weights.h5
+*.nmconnection
+install_yonsei_wifi.sh
