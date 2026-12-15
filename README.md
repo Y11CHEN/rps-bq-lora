@@ -15,6 +15,10 @@ FP16 LoRA와 1비트 BQ-LoRA의 정확도와 어댑터 용량을 비교하고, �
    - BQ-LoRA: `W' = W + s · sign(A)·sign(B) / r`, A와 B는 부호(1비트)만 저장하고, 층마다 공유 스케일 s 하나(16비트)를 둔다. 학습할 때는 실수값을 유지하고, 순전파에서만 부호를 쓰며, 역전파는 STE(straight-through estimator)로 근사한다.
 4. **배포**: 학습이 끝난 어댑터를 가중치에 합쳐(`W + ΔW`) `.tflite`로 내보낸다. 입출력 형식은 수업 모델과 같다(입력 1×64×64×3 float32, RGB 0~255 / 출력 3개 점수, 0=scissors 1=rock 2=paper).
 
+## 시연 영상
+
+https://github.com/user-attachments/assets/8735f12a-fbc0-4302-9c9b-7410da58e084
+
 ## 결과
 
 테스트: 실제 사진에서 잘라낸 손 이미지 159장. rank 8, 12 epoch. 같은 코드로 2번 학습했다(1회차: `results/results.json`, 2회차: `results/results_run2.json`).
